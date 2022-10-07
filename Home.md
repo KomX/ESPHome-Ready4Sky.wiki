@@ -41,11 +41,11 @@ button:
 
 #### Пояснение к коду
 * scan_parameters (Optional) Заголовок блока параметров. Отсутствие заголовка выставит параметры по умолчанию.
-** monitor (Optional, default=false) Параметр. В активном состоянии производится поиск устройств.
-** interval (Optional, default=150ms) Параметр. Задаёт интервал сканирования.
-** window (Optional, default=50ms) Параметр. Задаёт окно сканирования.
-** duration (Optional, default=30s) Параметр. Задаёт продолжительность сканирования.
-** active (Optional, default=true) Параметр. Задаёт режим сканирования активный/парссивный.
+* monitor (Optional, default=false) Параметр. В активном состоянии производится поиск устройств.
+* interval (Optional, default=150ms) Параметр. Задаёт интервал сканирования.
+* window (Optional, default=50ms) Параметр. Задаёт окно сканирования.
+* duration (Optional, default=30s) Параметр. Задаёт продолжительность сканирования.
+* active (Optional, default=true) Параметр. Задаёт режим сканирования активный/парссивный.
 
 Результаты мониторинга используются в компонентах SkyKettle, SkyIron и т.д.
 
