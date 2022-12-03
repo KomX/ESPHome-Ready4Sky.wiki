@@ -1,4 +1,4 @@
-# ESPHome Ready4Sky шлюз для устройств Redmond
+# ESPHome-Ready4Sky шлюз на базе ESP32 для Redmond Ready4Sky устройств.  
 
 ## Основное
 
